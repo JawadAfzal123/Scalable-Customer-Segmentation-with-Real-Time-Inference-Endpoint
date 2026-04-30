@@ -7,6 +7,7 @@ import pickle
 
 from src.exception import CustomException
 
+# Save object
 def save_object(file_path, obj):
     try:
         dir_path = os.path.dirname(file_path)
